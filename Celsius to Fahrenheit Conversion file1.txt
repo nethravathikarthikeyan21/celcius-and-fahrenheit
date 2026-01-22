@@ -1,0 +1,23 @@
+Celsius to Fahrenheit Conversion
+
+#include <stdio.h>
+
+int main() {
+    float celsius, fahrenheit;
+
+    // Ask user to enter temperature in Celsius
+    printf("Enter temperature in Celsius: ");
+    scanf("%f", &celsius);
+
+    // Convert Celsius to Fahrenheit
+    fahrenheit = (celsius * 9 / 5) + 32;
+
+    // Display the result
+    printf("Temperature in Fahrenheit: %.2f", fahrenheit);
+
+    return 0;
+}
+
+Output:
+Enter temperature in Celsius: 25
+Temperature in Fahrenheit: 77.00
